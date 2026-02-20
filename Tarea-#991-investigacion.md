@@ -73,6 +73,7 @@ Los sistemas POSIX surgieron para estandarizar los sistemas tipo Unix y permitir
 
 ## Fuentes o  referencias:
 
-[LinuxPlace – Artículo sobre POSIX](https://linuxplace.net/articles/article_0044.php)
-[PhoenixNAP – ¿Qué es POSIX?](https://www.phoenixnap.mx/glosario/POSIX)
+- [LinuxPlace – Artículo sobre POSIX(https://linuxplace.net/articles/article_0044.php)
+
+- [PhoenixNAP – ¿Qué es POSIX?](https://www.phoenixnap.mx/glosario/POSIX)
 
