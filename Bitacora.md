@@ -18,7 +18,8 @@ no asistí
 ## ## Clase 4 05/02/26
 
 fue participaciones y una explicacion de los comandos basicos y unos nuevos Comandos 
-Apuntes
+
+* Apuntes
 Conexión SSH
 ssh user@hostname -p 2222
 Comprimir / Descomprimir
@@ -52,13 +53,13 @@ sed -i 's/^PASS_MIN_DAYS.*/PASS_MIN_DAYS 7/' /etc/login.defs
 ## ## Clase 5 10/02/26
 
 La clase fue de comandos y prueba
-![imagen](<img width="1142" height="642" alt="Screenshot 2026-02-24 080821" src="https://github.com/user-attachments/assets/db33a472-5931-4e39-9d7c-7a8043ee2db8" />)
+<img width="1142" height="642" alt="Screenshot 2026-02-24 080821" src="https://github.com/user-attachments/assets/02b40ba1-5f06-4c06-bdd4-9ebb388bbcfb" />
 
 ## ## clase 6 19/02/26
 
 Participacion de clase de explicar para que sirve la linea de codigo 
 
-apuntes Comandos básicos
+* apuntes Comandos básicos
 ssh → conectarte a otra máquina
 touch → crear o cambiar el nombre de un archivo
 mv → mover archivo de un lado a otro
