@@ -52,7 +52,9 @@ sed -i 's/^PASS_MIN_DAYS.*/PASS_MIN_DAYS 7/' /etc/login.defs
 ## ## Clase 5 10/02/26
 
 La clase fue de comandos y prueba
-![imagen](<img width="1142" height="642" alt="Screenshot 2026-02-24 080821" src="https://github.com/user-attachments/assets/a811bf94-f4aa-40a3-adbf-ab59a24e9dd9"/>)
+![imagen](
+<img width="1142" height="642" alt="Screenshot 2026-02-24 080821" src="https://github.com/user-attachments/assets/db33a472-5931-4e39-9d7c-7a8043ee2db8" />
+)
 
 ## ## clase 6 19/02/26
 
